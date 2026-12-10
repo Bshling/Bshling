@@ -21,5 +21,6 @@ I pick project topics close to that work: orders and suppliers, bank customers, 
 SQL (SQL Server, SQLite) · Python (pandas, matplotlib, seaborn) · Power BI · Excel · Jupyter
 
 ## Contact
-<!-- Add your LinkedIn link here: [LinkedIn](https://www.linkedin.com/in/...) -->
+[LinkedIn](https://www.linkedin.com/in/benshlingbaum)
+
 Hebrew and English (native level).
